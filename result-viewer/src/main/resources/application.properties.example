@@ -1,0 +1,14 @@
+spring.application.name=result-viewer
+spring.datasource.url = DB_URL
+spring.datasource.username = DB_USERNAME
+spring.datasource.password = DB_PASSWORD
+
+
+spring.jpa.show-sql = true
+spring.jpa.properties.hibernate.format-sql=true
+spring.jpa.hibernate.ddl-auto = update
+
+spring.security.user.name= username
+spring.security.user.password=password
+
+logging.level.org.springframework.security=DEBUG

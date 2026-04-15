@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Home</title>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex justify-between items-center h-16">
+
+            <!-- Logo -->
+            <div class="text-2xl font-bold text-blue-600">
+                Result Viewer
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a th:href="@{'/'}"  class="text-gray-700 hover:text-blue-600">Home</a>
+                <a th:href="@{'/view-result'}"  class="text-gray-700 hover:text-blue-600">View Result</a>
+                <a th:href="@{'admin/add-result'}"  class="text-gray-700 hover:text-blue-600">Add Result</a>
+                <a th:href="@{'/help'}"  class="text-gray-700 hover:text-blue-600">Help</a>
+            </div>
+
+            <!-- Mobile Button -->
+            <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                ☰
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+        <a th:href="@{'/'}"  class="block py-2 text-gray-700 hover:text-blue-600">Home</a>
+        <a th:href="@{'/view-result'}" class="block py-2 text-gray-700 hover:text-blue-600">View Result</a>
+        <a th:href="@{'admin/add-result'}" class="block py-2 text-gray-700 hover:text-blue-600">Add Result</a>
+        <a th:href="@{'/help'}" class="block py-2 text-gray-700 hover:text-blue-600">Help</a>
+    </div>
+</nav>
+
+<script>
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+</script>
+
+<!-- HERO SECTION -->
+<section class="bg-blue-600 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-24 text-center">
+        <h1 class="text-5xl font-bold mb-6">Result Viewer</h1>
+        <p class="text-xl mb-8">Quickly check and manage your results in one simple place.</p>
+        <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">
+            Get Started
+        </button>
+    </div>
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Features</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold mb-3">Fast Result Search</h3>
+                <p class="text-gray-600">Find your exam results instantly using roll number or name.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold mb-3">Secure Access</h3>
+                <p class="text-gray-600">Your academic results are stored securely with proper authentication.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold mb-3">Download Results</h3>
+                <p class="text-gray-600">Download or print your results easily in just one click.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ACTION SECTION -->
+<section class="bg-blue-600 text-white py-20">
+    <div class="max-w-4xl mx-auto text-center px-6">
+        <h2 class="text-3xl font-bold mb-6">Check Your Results Now</h2>
+        <p class="mb-8 text-lg">Access your results quickly and securely with Result Viewer.</p>
+        <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">
+            View Results
+        </button>
+    </div>
+</section>
+
+
+<!-- TESTIMONIAL SECTION -->
+<section class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">What Users Say</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <p class="text-gray-600 mb-4">"Very easy to check my results. The interface is clean and fast."</p>
+                <h4 class="font-semibold">Student A</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <p class="text-gray-600 mb-4">"Saved me a lot of time during exam result season."</p>
+                <h4 class="font-semibold">Student B</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <p class="text-gray-600 mb-4">"Simple and reliable platform for checking results."</p>
+                <h4 class="font-semibold">Student C</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-6 text-center">
+    <p>© 2026 Result Viewer. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
